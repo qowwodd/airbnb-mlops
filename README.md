@@ -115,6 +115,6 @@ python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-В Google Colab: добавьте в Secrets `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `S3_BUCKET`, `S3_KEY`, включите Notebook access и выполните все ячейки сверху вниз.
+В Google Colab: добавьте в Секретах `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `S3_BUCKET`, `S3_KEY`, включите Notebook access и выполните все ячейки сверху вниз.
 
 Файл `model.pkl` в Git не хранится: он создается при запуске `02_pipeline.ipynb` или сервиса `train`.
