@@ -1,0 +1,14 @@
+# Образ для обучения модели
+FROM python:3.12-slim
+
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1
+
+# Сначала зависимости: этот слой кэшируется при изменении кода
+COPY requirements-docker.txt .
+RUN pip install --no-cache-dir -r requirements-docker.txt
+
+# Копируется только нужный код, без .env и ключей
+COPY train.py .
+
+CMD ["python", "train.py"]
