@@ -29,5 +29,14 @@ services:
       train:
         condition: service_completed_successfully
 
+  streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile.streamlit
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+
 volumes:
   model-data:
