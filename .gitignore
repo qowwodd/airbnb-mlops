@@ -6,10 +6,3 @@ secretkeys.py
 data/
 *.pkl
 .DS_Store
-
-# MLflow
-mlflow.db
-mlruns/
-
-# Pytest
-.pytest_cache/
